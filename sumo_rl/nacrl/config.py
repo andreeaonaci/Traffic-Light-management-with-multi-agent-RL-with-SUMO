@@ -13,7 +13,7 @@ class NACRLConfig:
     SWITCH_PENALTY = 0.05
 
     # Replay buffer
-    BUFFER_SIZE = 256
+    BUFFER_SIZE = 120
 
     # Embedding
     EMBED_DIM = 128
@@ -22,12 +22,12 @@ class NACRLConfig:
 
     # Actor
     ACTOR_HIDDEN_DIMS = [256, 256, 128]
-    ACTOR_LR = 3e-4
+    ACTOR_LR = 5e-4
     ENTROPY_COEF = 0.01
 
     # Critic
     CRITIC_HIDDEN_DIMS = [512, 256, 128]
-    CRITIC_LR = 3e-4
+    CRITIC_LR = 2.5e-4
     CRITIC_COEF = 1.0
     CRITIC_DELTA = 0.4   # Huber loss delta (SmoothL1)
 

@@ -116,8 +116,8 @@ class PaperPlotter:
 # End of plotter.py
 if __name__ == "__main__":
     plotter = PaperPlotter(
-        csv_dir="outputs/20260202-153212",
-        out_dir="paper_plots",
+        csv_dir="outputs/20260202-173352",
+        out_dir="paper_plots_old",
         warmup_steps=1,
         smooth_window=1,
     )

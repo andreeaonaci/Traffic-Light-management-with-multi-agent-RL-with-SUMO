@@ -180,7 +180,7 @@ class PaperPlotter:
 
 
 if __name__ == "__main__":
-    csv_dir = "outputs/20260203-140953"
+    csv_dir = "outputs/20260204-003936"
     plotter = PaperPlotter(
         csv_dir=csv_dir,
         out_dir=os.path.join(csv_dir, "paper_plots"),
